@@ -1,0 +1,17 @@
+# Binaries
+/bin/
+gateway
+gateway.exe
+
+# Local config
+config.yaml
+
+# Test / coverage
+*.out
+coverage.html
+
+# Editor
+.idea/
+.vscode/
+*.swp
+.DS_Store
