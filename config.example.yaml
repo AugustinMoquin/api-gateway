@@ -1,0 +1,16 @@
+listen: ":8080"
+
+# Requests per second allowed per client (by API key, or IP if unauthenticated).
+rate_limit:
+  requests_per_second: 5
+  burst: 10
+
+# Valid API keys. Requests must send one via the X-API-Key header.
+api_keys:
+  - dev-local-key
+
+routes:
+  - prefix: /httpbin/
+    upstream: https://httpbin.org
+  - prefix: /example/
+    upstream: https://example.com
