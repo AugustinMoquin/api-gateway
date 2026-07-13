@@ -1,7 +1,7 @@
 # Binaries
 /bin/
-gateway
-gateway.exe
+/gateway
+/gateway.exe
 
 # Local config
 config.yaml
