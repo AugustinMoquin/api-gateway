@@ -1,5 +1,7 @@
 # api-gateway
 
+[![CI](https://github.com/AugustinMoquin/api-gateway/actions/workflows/ci.yml/badge.svg)](https://github.com/AugustinMoquin/api-gateway/actions/workflows/ci.yml)
+
 A small reverse proxy / API gateway in Go. It forwards requests to upstream
 services based on path prefixes, with API-key auth and per-client rate limiting
 in front.
